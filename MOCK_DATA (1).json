@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1
+  },
+  {
+    "id": 3,
+    "email": "kcullip2@cargocollective.com",
+    "gender": "Male",
+    "name": "Kaleb"
+  },
+  {
+    "id": 4,
+    "email": "ssysland3@blogs.com",
+    "gender": "Bigender",
+    "name": "Sax"
+  },
+  {
+    "id": 5,
+    "email": "mantczak4@usgs.gov",
+    "gender": "Female",
+    "name": "Marcellina"
+  },
+  {
+    "id": 6,
+    "email": "dkupke5@patch.com",
+    "gender": "Male",
+    "name": "Dwayne"
+  },
+  {
+    "id": 7,
+    "email": "zkilbourn6@mtv.com",
+    "gender": "Genderqueer",
+    "name": "Zechariah"
+  },
+  {
+    "id": 8,
+    "email": "gruddy7@angelfire.com",
+    "gender": "Male",
+    "name": "Gallard"
+  },
+  {
+    "id": 9,
+    "email": "pfeldberger8@unc.edu",
+    "gender": "Male",
+    "name": "Palmer"
+  },
+  {
+    "id": 10,
+    "email": "eacum9@meetup.com",
+    "gender": "Male",
+    "name": "Emerson"
+  },
+  {
+    "id": 11,
+    "email": "kbrendea@wiley.com",
+    "gender": "Female",
+    "name": "Kyle"
+  },
+  {
+    "id": 12,
+    "email": "shussyb@free.fr",
+    "gender": "Female",
+    "name": "Storm"
+  },
+  {
+    "name": "faizan",
+    "job": "timePass",
+    "adress": "mumbai",
+    "id": 13
+  },
+  {
+    "name ": "mohammad",
+    "id": 14
+  },
+  {
+    "name ": "viratking",
+    "city": "delhi",
+    "order": "3",
+    "role": "batsman",
+    "ranking": "1",
+    "wife": "anushka",
+    "birthday": "5 nov",
+    "brother": "akash kohli",
+    "team": "banglore",
+    "id": 15
+  }
+]
